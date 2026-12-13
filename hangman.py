@@ -56,6 +56,7 @@ while attempts > 0:
         attempts -= 1
         print("Wrong Guess!")
         print("Remaining attempts:", attempts)
+        
 
 # Step 12: Check losing condition
 if attempts == 0:
